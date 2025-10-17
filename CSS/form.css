@@ -1,0 +1,118 @@
+/* ========================================= */
+/* ESTILOS PARA O FORMULÁRIO DE ADIÇÃO DE LIVROS */
+/* (Adicione isto em seu arquivo painel.css) */
+/* ========================================= */
+
+.add-book-form {
+    background-color: #fff;
+    padding: 20px 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #2980b9; /* Cor de destaque */
+}
+
+.add-book-form h2 {
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex; /* Para alinhar label e input */
+    flex-direction: column;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group select {
+    width: 100%; /* Ocupa toda a largura do container */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Garante que padding e border não aumentem a largura total */
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.form-group input[type="text"]:focus,
+.form-group select:focus {
+    border-color: #2980b9;
+    outline: none;
+    box-shadow: 0 0 5px rgba(41, 128, 185, 0.3);
+}
+
+/* Estilo para o botão de submissão */
+.add-book-form button[type="submit"] {
+    background-color: #27ae60; /* Verde, para Ação de Adicionar */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+    width: 100%; /* Opcional: para o botão ocupar a largura toda */
+    margin-top: 10px;
+}
+
+.add-book-form button[type="submit"]:hover {
+    background-color: #2ecc71; /* Verde mais claro ao passar o mouse */
+}
+
+.add-book-form button[type="submit"]:active {
+    transform: scale(0.99);
+}
+
+/* ========================================= */
+/* MELHORIAS BÁSICAS NA TABELA */
+/* ========================================= */
+
+.recent-activity table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.recent-activity th, .recent-activity td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.recent-activity th {
+    background-color: #f2f2f2;
+    color: #333;
+    font-weight: 600;
+}
+
+.recent-activity tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Estilo para as novas linhas adicionadas (primeira linha) */
+.recent-activity tbody tr:first-child {
+    background-color: #e8f5e9; /* Destaque sutil para novos itens */
+}
+
+.recent-activity td a {
+    text-decoration: none;
+    color: #3498db;
+    margin-right: 5px;
+    transition: color 0.3s;
+}
+
+.recent-activity td a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
